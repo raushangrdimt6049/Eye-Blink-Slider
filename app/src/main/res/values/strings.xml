@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Eye Blink Slider</string>
+    <string name="accessibility_service_description">Enables scrolling by blinking your eyes.</string>
+</resources>
